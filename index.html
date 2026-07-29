@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Aldyn Rahmadani</title>
+
+    <!-- STEP 2: CDN CSS Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Styling Warna Background, Avatar Teks AR, & Media Query -->
+    <style>
+      /* Styling Gradien & Tema Warna */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8fafc;
+      }
+
+      /* Hero Section dengan Gradien Cerah Modern */
+      .hero-section {
+        background: linear-gradient(
+          135deg,
+          #4f46e5 0%,
+          #7c3aed 50%,
+          #db2777 100%
+        );
+        color: #ffffff;
+      }
+
+      /* Skills Section dengan Gradien Soft Warm */
+      .skills-section {
+        background: linear-gradient(135deg, #e0e7ff 0%, #fae8ff 100%);
+      }
+
+      /* Contact Section dengan Gradien Soft Cool */
+      .contact-section {
+        background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
+      }
+
+      /* Styling Pengganti Foto (Avatar Teks AR) */
+      .avatar-hero {
+        width: 280px;
+        height: 280px;
+        background: linear-gradient(135deg, #ffc107 0%, #fd7e14 100%);
+        color: #ffffff;
+        font-size: 5.5rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+      }
+
+      .avatar-about {
+        width: 250px;
+        height: 250px;
+        background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+        color: #ffffff;
+        font-size: 4.5rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+      }
+
+      /* Efek Kartu Berwarna & Shadow */
+      .custom-card {
+        border: none;
+        border-radius: 15px;
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+      .custom-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+      }
+
+      /* Media Query */
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 2.2rem;
+        }
+        .avatar-hero {
+          width: 200px;
+          height: 200px;
+          font-size: 4rem;
+        }
+        .avatar-about {
+          width: 180px;
+          height: 180px;
+          font-size: 3.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- STEP 6: Responsive Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="#"
+          >Aldyn Rahmadani</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- STEP 5: Responsive Hero Section -->
+    <section id="home" class="py-5 hero-section shadow-sm">
+      <div class="container py-5">
+        <div class="row align-items-center">
+          <div
+            class="col-lg-6 col-md-12 text-center text-lg-start mb-4 mb-lg-0"
+          >
+            <span
+              class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3 fw-semibold"
+              >Selamat Datang</span
+            >
+            <h1 class="display-4 fw-bold hero-title">
+              Halo, Saya Aldyn Rahmadani
+            </h1>
+            <p class="lead opacity-90">Frontend Developer & UI/UX Designer</p>
+            <p class="opacity-75">
+              📍 Desa Ciwiru, Kec. Pasawahan, Kab. Kuningan
+            </p>
+            <a
+              href="#contact"
+              class="btn btn-warning text-dark fw-bold btn-lg rounded-pill shadow mt-2"
+              >Hubungi Saya</a
+            >
+          </div>
+          <!-- Pengganti Foto Hero: Inisial AR Lingkaran -->
+          <div class="col-lg-6 col-md-12 d-flex justify-content-center">
+            <div
+              class="avatar-hero rounded-circle d-flex align-items-center justify-content-center shadow-lg border border-4 border-white"
+            >
+              AR
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 7: Responsive About Section -->
+    <section id="about" class="py-5 bg-white">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold text-primary mb-5">Tentang Saya</h2>
+        <div class="row align-items-center">
+          <!-- Pengganti Foto About: Inisial AR Persegi Rounded -->
+          <div class="col-lg-5 d-flex justify-content-center mb-4 mb-lg-0">
+            <div
+              class="avatar-about rounded-4 d-flex align-items-center justify-content-center shadow-lg border border-3 border-primary"
+            >
+              AR
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <h3 class="fw-bold text-dark">Pengembang Web & Desainer UI/UX</h3>
+            <p class="text-secondary lead fs-6">
+              Saya Aldyn Rahmadani, seorang pengembang antarmuka web yang
+              berfokus pada desain responsif dan pengalaman pengguna yang
+              optimal[cite: 1]. Berdomisili di Pasawahan, Kuningan, dan
+              menguasai teknologi web modern seperti HTML5, CSS3, JavaScript,
+              dan Bootstrap 5[cite: 1].
+            </p>
+            <div class="d-flex gap-2 mt-4 flex-wrap">
+              <span
+                class="badge bg-primary-subtle text-primary border border-primary px-3 py-2 rounded-pill"
+                >UI/UX Design</span
+              >
+              <span
+                class="badge bg-success-subtle text-success border border-success px-3 py-2 rounded-pill"
+                >Frontend Web</span
+              >
+              <span
+                class="badge bg-danger-subtle text-danger border border-danger px-3 py-2 rounded-pill"
+                >Bootstrap 5</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 8: Responsive Skills Section -->
+    <section id="skills" class="py-5 skills-section shadow-sm">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold text-dark mb-5">Keahlian Utama</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <div class="card custom-card p-4 shadow-sm bg-white">
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-bold text-dark"
+                >
+                  <span>HTML & CSS</span>
+                  <span>90%</span>
+                </div>
+                <div class="progress" style="height: 12px">
+                  <div
+                    class="progress-bar bg-primary progress-bar-striped progress-bar-animated"
+                    style="width: 90%"
+                  ></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-bold text-dark"
+                >
+                  <span>JavaScript</span>
+                  <span>80%</span>
+                </div>
+                <div class="progress" style="height: 12px">
+                  <div
+                    class="progress-bar bg-success progress-bar-striped progress-bar-animated"
+                    style="width: 80%"
+                  ></div>
+                </div>
+              </div>
+              <div>
+                <div
+                  class="d-flex justify-content-between mb-1 fw-bold text-dark"
+                >
+                  <span>Bootstrap 5</span>
+                  <span>85%</span>
+                </div>
+                <div class="progress" style="height: 12px">
+                  <div
+                    class="progress-bar bg-info progress-bar-striped progress-bar-animated"
+                    style="width: 85%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 9: Responsive Portfolio Section -->
+    <section id="portfolio" class="py-5 bg-white">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold text-primary mb-5">Portofolio Proyek</h2>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="card custom-card shadow-sm h-100 overflow-hidden">
+              <img
+                src="https://via.placeholder.com/300x200"
+                class="card-img-top"
+                alt="Project 1"
+              />
+              <div class="card-body">
+                <span class="badge bg-primary mb-2">Web App</span>
+                <h5 class="card-title fw-bold">E-Commerce Web</h5>
+                <p class="card-text text-muted">
+                  Aplikasi toko online responsif menggunakan Bootstrap 5[cite:
+                  1].
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="card custom-card shadow-sm h-100 overflow-hidden">
+              <img
+                src="https://via.placeholder.com/300x200"
+                class="card-img-top"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <span class="badge bg-success mb-2">UI/UX Design</span>
+                <h5 class="card-title fw-bold">Dashboard Admin</h5>
+                <p class="card-text text-muted">
+                  Desain UI/UX admin panel yang interaktif dan responsif[cite:
+                  1].
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="card shadow-sm h-100 overflow-hidden custom-card">
+              <img
+                src="https://via.placeholder.com/300x200"
+                class="card-img-top"
+                alt="Project 3"
+              />
+              <div class="card-body">
+                <span class="badge bg-danger mb-2">Landing Page</span>
+                <h5 class="card-title fw-bold">Company Profile</h5>
+                <p class="card-text text-muted">
+                  Website landing page perusahaan interaktif[cite: 1].
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 10: Responsive Contact Section -->
+    <section id="contact" class="py-5 contact-section">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold text-dark mb-5">Hubungi Saya</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card custom-card p-4 shadow-sm bg-white">
+              <form>
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Masukkan nama Anda"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Masukkan email Anda"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">Pesan</label>
+                  <textarea
+                    class="form-control"
+                    rows="4"
+                    placeholder="Tuliskan pesan Anda"
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary w-100 rounded-pill fw-bold"
+                >
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div
+              class="ratio ratio-16x9 h-100 rounded-4 shadow overflow-hidden border border-white border-4"
+            >
+              <iframe
+                src="https://maps.google.com/maps?q=Ciwiru+Pasawahan+Kuningan&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 11: Responsive Footer -->
+    <footer class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row g-4 text-center text-md-start">
+          <div class="col-lg-4 col-12">
+            <h5 class="text-warning fw-bold">Aldyn Rahmadani</h5>
+            <p class="small text-secondary">
+              Desa Ciwiru, Kecamatan Pasawahan, Kabupaten Kuningan, Jawa
+              Barat[cite: 1].
+            </p>
+          </div>
+          <div class="col-lg-4 col-12">
+            <h5 class="text-white fw-bold">Navigasi Cepat</h5>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="#home" class="text-secondary text-decoration-none"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="#about" class="text-secondary text-decoration-none"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="#portfolio" class="text-secondary text-decoration-none"
+                  >Portfolio</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-12">
+            <h5 class="text-white fw-bold">Media Sosial</h5>
+            <p class="small text-secondary">
+              LinkedIn | GitHub | Instagram[cite: 1]
+            </p>
+          </div>
+        </div>
+        <hr class="border-secondary mt-4" />
+        <p class="text-center small text-secondary mb-0">
+          &copy; 2026 Aldyn Rahmadani. All rights reserved[cite: 1].
+        </p>
+      </div>
+    </footer>
+
+    <!-- STEP 2: JS Bootstrap 5 Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
